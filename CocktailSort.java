@@ -1,4 +1,3 @@
-// Java program for implementation of Cocktail Sort 
 public class CocktailSort { 
  void cocktailSort(int a[]) 
  { 
@@ -7,13 +6,10 @@ public class CocktailSort {
   int end = a.length; 
 
   while (swapped == true) { 
-   // reset the swapped flag on entering the 
-   // loop, because it might be true from a 
-   // previous iteration. s
+   // reset the swapped flag on entering the loop, because it might be true from a previous iteration
    swapped = false; 
 
-   // loop from bottom to top same as 
-   // the bubble sort 
+   // loop from bottom to top same as the bubble sort 
    for (int i = start; i < end - 1; ++i) { 
     if (a[i] > a[i + 1]) { 
      int temp = a[i]; 
@@ -27,16 +23,13 @@ public class CocktailSort {
    if (swapped == false) 
     break; 
 
-   // otherwise, reset the swapped flag so that it 
-   // can be used in the next stage 
+   // otherwise, reset the swapped flag so that it can be used in the next stage 
    swapped = false; 
 
-   // move the end point back by one, because 
-   // item at the end is in its rightful spot 
+   // move the end point back by one, because the item at the end is in its rightful spot 
    end = end - 1; 
 
-   // from top to bottom, doing the 
-   // same comparison as in the previous stage 
+   // from top to bottom, doing the same comparison as in the previous stage 
    for (int i = end - 1; i >= start; i--) { 
     if (a[i] > a[i + 1]) { 
      int temp = a[i]; 
@@ -46,14 +39,12 @@ public class CocktailSort {
     } 
    } 
 
-   // increase the starting point, because 
-   // the last stage would have moved the next 
-   // smallest number to its rightful spot. 
+   // increase the starting point, because the last stage would have moved the next smallest number to its rightful spot. 
    start = start + 1; 
   } 
  } 
 
- /* Prints the array */
+ // Prints the array
  void printArray(int a[]) 
  { 
   int n = a.length; 
@@ -62,13 +53,14 @@ public class CocktailSort {
   System.out.println(); 
  } 
 
- // Driver method 
- public static void main(String[] args) 
- { 
-  CocktailSort ob = new CocktailSort(); 
-  int a[] = { 5, 1, 4, 2, 8, 0, 2 }; 
-  ob.cocktailSort(a); 
-  System.out.println("Sorted array"); 
-  ob.printArray(a); 
- } 
+ // ------------------------ Driver method (uncomment this for testing) ------------------------ 
+ // public static void main(String[] args) 
+ // { 
+ //  CocktailSort ob = new CocktailSort(); 
+ //  int a[] = { 5, 1, 4, 2, 8, 0, 2 }; 
+ //  ob.cocktailSort(a); 
+ //  System.out.println("Sorted array"); 
+ //  ob.printArray(a); 
+ // } 
+
 }
