@@ -1,6 +1,5 @@
 public class CocktailSort { 
- void cocktailSort(int a[]) 
- { 
+ void cocktailSort(int a[]) { 
   boolean swapped = true; 
   int start = 0; 
   int end = a.length; 
@@ -64,3 +63,4 @@ public class CocktailSort {
  // } 
 
 }
+
